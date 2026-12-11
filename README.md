@@ -1,7 +1,7 @@
 
 <!-- BANNER -->
 <p align="center">
-  <img src="https://i.pinimg.com/originals/5e/de/1a/5ede1ae1ced5dc62185d140abae813e0.gif" width="100%" />
+  <img src="https://i.pinimg.com/1200x/1f/b9/87/1fb987f1fddc362a602d04e3920d3ec5.jpg" width="100%" height="300vh" />
 </p>
 
 <h1 align="center">HI 👋 I'm Michel Rezini</h1>
@@ -109,10 +109,6 @@ My goal is to become a professional backend developer, build real-world applicat
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=c0d3xrz&theme=github_dark" />
 </p>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=c0d3xrz&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=c0d3xrz&layout=compact&theme=github_dark&hide_border=true" />
-</p>
 
 ---
 
